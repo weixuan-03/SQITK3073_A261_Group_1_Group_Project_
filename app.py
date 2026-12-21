@@ -684,7 +684,7 @@ class SMEDashboard(ctk.CTk):
     def create_layout(self):
 
         self.sidebar = ctk.CTkFrame(
-            self, width=240, corner_radius=0
+            self, width=240, corner_radius=0, fg_color="#1F2A44"
         )
         self.sidebar.pack(side="left", fill="y")
         self.sidebar.pack_propagate(False)
@@ -1044,6 +1044,9 @@ class SMEDashboard(ctk.CTk):
                 ha="center", va="center"
             )
             ax2.set_title("Expected Monthly Cash Collection")
+
+        ax1.set_facecolor("#E0F2FE")
+        ax2.set_facecolor("#E0F2FE")
 
         figure.tight_layout()
         self.add_chart(chart_frame, figure)
@@ -1835,3 +1838,4 @@ if __name__ == "__main__":
             "Application Error",
             str(error)
         )
+
