@@ -1,0 +1,41 @@
+client_id,client_name,payment_type,credit_limit,industry_group
+C001,Client 1,Per Bill,13556,471
+C002,Client 2,Weekly,13890,451
+C003,Client 3,Per Bill,40740,472
+C004,Client 4,Per Bill,24502,452
+C005,Client 5,Weekly,31777,451
+C006,Client 6,Weekly,20627,472
+C007,Client 7,Per Bill,18792,472
+C008,Client 8,Monthly,18433,472
+C009,Client 9,Per Bill,21016,451
+C010,Client 10,Per Bill,33897,451
+C011,Client 11,Per Bill,12612,451
+C012,Client 12,Per Bill,33483,471
+C013,Client 13,Weekly,27159,451
+C014,Client 14,Per Bill,24541,451
+C015,Client 15,Monthly,45920,451
+C016,Client 16,Weekly,36531,471
+C017,Client 17,Monthly,11585,451
+C018,Client 18,Monthly,13943,472
+C019,Client 19,Monthly,33939,451
+C020,Client 20,Monthly,29457,472
+C021,Client 21,Weekly,11021,472
+C022,Client 22,Weekly,21653,472
+C023,Client 23,Monthly,23417,471
+C024,Client 24,Monthly,19692,471
+C025,Client 25,Weekly,16873,471
+C026,Client 26,Weekly,15675,451
+C027,Client 27,Weekly,10161,472
+C028,Client 28,Per Bill,47065,471
+C029,Client 29,Per Bill,36557,471
+C030,Client 30,Per Bill,43763,451
+C031,Client 31,Monthly,42606,471
+C032,Client 32,Per Bill,21534,451
+C033,Client 33,Monthly,39127,452
+C034,Client 34,Monthly,35851,471
+C035,Client 35,Per Bill,11016,452
+C036,Client 36,Monthly,34253,451
+C037,Client 37,Per Bill,34276,472
+C038,Client 38,Per Bill,33247,471
+C039,Client 39,Weekly,34300,451
+C040,Client 40,Per Bill,18529,472
